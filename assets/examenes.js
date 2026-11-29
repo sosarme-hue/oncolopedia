@@ -11,7 +11,8 @@
   var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
   var shuffle = function (a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; };
   var L = ["A", "B", "C", "D", "E", "F"];
-  var cfg = { c: "*", l: "*", n: 20, m: "practica" };
+  var SMALL = QS.length <= 10; // versión gratuita reducida (p. ej. 5 preguntas): sin filtros
+  var cfg = { c: "*", l: "*", n: SMALL ? 0 : 20, m: "practica" };
   var run = null;
 
   function pool() { return QS.filter(function (q) { return (cfg.c === "*" || q.c === cfg.c) && (cfg.l === "*" || q.l === cfg.l); }); }
@@ -26,14 +27,14 @@
     run = null;
     var cats = [["*", T.allCats]].concat(Object.keys(D.cats).map(function (k) { return [k, D.cats[k]]; }));
     var lv = [["*", T.allLevels]].concat(Object.keys(D.levels).map(function (k) { return [k, D.levels[k]]; }));
-    var ns = [[10, "10"], [20, "20"], [40, "40"], [0, T.all]];
+    var ns = D.qs.length <= 10 ? [[0, T.all]] : [[10, "10"], [20, "20"], [40, "40"], [0, T.all]];
     var ms = [["practica", T.practice], ["examen", T.exam]];
     app.innerHTML =
       '<div class="ex-setup">' +
       "<h2>" + esc(T.setupTitle) + "</h2>" +
-      '<p class="ex-lab">' + esc(T.block) + "</p>" + chips("c", cats, cfg.c) +
+      (SMALL ? "" : '<p class="ex-lab">' + esc(T.block) + "</p>" + chips("c", cats, cfg.c) +
       '<p class="ex-lab">' + esc(T.level) + "</p>" + chips("l", lv, cfg.l) +
-      '<p class="ex-lab">' + esc(T.howMany) + "</p>" + chips("n", ns, cfg.n) +
+      '<p class="ex-lab">' + esc(T.howMany) + "</p>" + chips("n", ns, cfg.n)) +
       '<p class="ex-lab">' + esc(T.mode) + "</p>" + chips("m", ms, cfg.m) +
       '<p class="ex-hint" id="ex-hint"></p>' +
       '<p class="actions"><button type="button" class="btn primary" id="ex-go">' + esc(T.start) + "</button></p>" +

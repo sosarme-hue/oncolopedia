@@ -1,3 +1,4 @@
+import sys
 #!/usr/bin/env python3
 """Oncolopedia · generador estático (basado en el de Geneticapedia).
 
@@ -594,6 +595,14 @@ def main():
     open(os.path.join(OUT, "sitemap.xml"), "w").write(sm)
     open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nSitemap: {SITE}sitemap.xml\n")
     print(len(urls), "páginas")
+    # Exámenes y Congresos se añaden sobre la web construida (no los genera este script).
+    pb = "/mnt/project-files/eventos-pedias/oncolopedia-postbuild/postbuild.py"
+    if os.path.exists(pb):
+        import subprocess
+        subprocess.run([sys.executable, pb, OUT], check=True)
+        print("postbuild: Exámenes y Congresos repuestos")
+    else:
+        print("AVISO: no encuentro", pb, "- faltarán Exámenes y Congresos; no publiques así")
 
 
 if __name__ == "__main__":

@@ -10,3 +10,4 @@
   Comprobar con `hosting_files_list-website-and-directories`.
 
 - Blog: el 4-12-2026 Alex autorizó que las entradas del blog programadas (cada tres días) se publiquen solas, sin esperar vista previa. El resto de cambios de la web siguen necesitando su sí.
+- build.py llama al final a /mnt/project-files/eventos-pedias/oncolopedia-postbuild/postbuild.py, que repone Exámenes y Congresos. Si no lo encuentra, avisa: no publiques así.

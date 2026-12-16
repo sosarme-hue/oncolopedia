@@ -45,7 +45,7 @@ Los errores clínicos que nos comunican los lectores se revisan en un plazo máx
 - **Corrección clínica**: cambia una cifra, una recomendación, una indicación, un plazo o cualquier dato que pueda influir en una decisión. Actualiza la fecha «**Contenido clínico revisado**» y se anota en el registro de abajo.
 - **Cambio de presentación**: diseño, enlaces, créditos de imágenes, índice o redacción sin cambiar el contenido. Solo actualiza la fecha «**Actualizado**».
 
-Si encuentras un error o algo desactualizado, escríbenos a [partenopides@gmail.com](mailto:partenopides@gmail.com).
+Si encuentras un error o algo desactualizado, escríbenos a [info@medpedia.net](mailto:info@medpedia.net).
 
 ## Registro de correcciones clínicas
 

@@ -21,4 +21,4 @@ Oncolopedia es una enciclopedia divulgativa. **No ofrece diagnóstico, tratamien
 
 ## Contacto
 
-[partenopides@gmail.com](mailto:partenopides@gmail.com)
+[info@medpedia.net](mailto:info@medpedia.net)

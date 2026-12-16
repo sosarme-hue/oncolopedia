@@ -45,7 +45,7 @@ Clinical errors reported by readers are reviewed within **seven days**.
 - **Clinical correction**: changes a figure, a recommendation, an indication, a timeframe or anything that could influence a decision. It updates the "**Clinical content reviewed**" date and is logged below.
 - **Presentation change**: design, links, image credits, table of contents or wording without changing the content. It only updates the "**Updated**" date.
 
-If you find a mistake or something out of date, write to [partenopides@gmail.com](mailto:partenopides@gmail.com).
+If you find a mistake or something out of date, write to [info@medpedia.net](mailto:info@medpedia.net).
 
 ## Log of clinical corrections
 

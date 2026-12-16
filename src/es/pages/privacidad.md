@@ -13,4 +13,4 @@ Si nos escribes por correo electrónico, usaremos tu dirección y tu mensaje sol
 
 Si en el futuro añadimos estadísticas de visitas o publicidad, se activarán solo con tu consentimiento y lo explicaremos aquí.
 
-**Responsable**: Alejandro Rosàs Navarro · [partenopides@gmail.com](mailto:partenopides@gmail.com)
+**Responsable**: Alejandro Rosàs Navarro · [info@medpedia.net](mailto:info@medpedia.net)

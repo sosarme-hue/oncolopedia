@@ -13,4 +13,4 @@ If you email us, we will use your address and message only to reply.
 
 If we ever add visitor statistics or advertising, they will only be switched on with your consent, and we will explain it here.
 
-**Controller**: Alejandro Rosàs Navarro · [partenopides@gmail.com](mailto:partenopides@gmail.com)
+**Controller**: Alejandro Rosàs Navarro · [info@medpedia.net](mailto:info@medpedia.net)

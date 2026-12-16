@@ -21,4 +21,4 @@ Oncolopedia is a general-audience encyclopedia. **It does not provide diagnosis,
 
 ## Contact
 
-[partenopides@gmail.com](mailto:partenopides@gmail.com)
+[info@medpedia.net](mailto:info@medpedia.net)

@@ -11,3 +11,4 @@
 
 - Blog: el 4-12-2026 Alex autorizó que las entradas del blog programadas (cada tres días) se publiquen solas, sin esperar vista previa. El resto de cambios de la web siguen necesitando su sí.
 - build.py llama al final a /mnt/project-files/eventos-pedias/oncolopedia-postbuild/postbuild.py, que repone Exámenes y Congresos. Si no lo encuentra, avisa: no publiques así.
+- Antes de cada ronda: `python3 tools/externos.py capturar /home/user/onco-site` (tras git pull de main) para guardar bloques que otros hilos añadan en main (p. ej. prevenir.si); build.py los repone. Revisa también `git log` de main por si hay cambios directos que haya que pasar a la fuente.

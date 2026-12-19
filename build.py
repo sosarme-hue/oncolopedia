@@ -603,6 +603,9 @@ def main():
         print("postbuild: Exámenes y Congresos repuestos")
     else:
         print("AVISO: no encuentro", pb, "- faltarán Exámenes y Congresos; no publiques así")
+    # Bloques añadidos por otros hilos directamente en main (prevenir.si, etc.)
+    import subprocess
+    subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "tools", "externos.py"), "aplicar", OUT], check=True)
 
 
 if __name__ == "__main__":
